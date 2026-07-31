@@ -1,0 +1,3 @@
+# Dependencies for the CPU only test suite (see tests/README.md).
+# Kept separate from requirements.txt: no runtime/GPU dependency is needed.
+pytest>=7.0
